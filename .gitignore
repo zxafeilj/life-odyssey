@@ -1,0 +1,17 @@
+# 私人内容（不上传 git）
+*.private.md
+
+# 对话目录的所有内容都是个人对话留痕
+对话/*
+!对话/索引.md
+!对话/README.md
+!对话/.gitkeep
+
+# Obsidian 工作区缓存
+.obsidian/workspace*
+.obsidian/cache
+.trash/
+
+# 系统文件
+.DS_Store
+Thumbs.db
